@@ -26,7 +26,7 @@ fetch('planos.json').then(r => r.json()).then(ids => Promise.all(ids.map(id =>
           <span class="pequeno">${p.variantes.length - 1} propuestas de distribución</span>
         </div>
       </a>
-      <p class="pequeno"><a href="${p.anuncio.url}" target="_blank" rel="noopener">Ver anuncio en ${p.anuncio.portal}</a></p>
+      ${p.anuncio.url ? `<p class="pequeno"><a href="${p.anuncio.url}" target="_blank" rel="noopener">Ver anuncio en ${p.anuncio.portal}</a></p>` : ''}
     </div>`).join('');
 });
 </script>

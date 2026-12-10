@@ -291,6 +291,7 @@ function mostrarAnuncio(a) {
 Promise.all([fetch(idPlano + '/plano.json', { cache: 'no-cache' }).then(r => r.json()), fetch('requisitos.json', { cache: 'no-cache' }).then(r => r.json())]).then(([p, r]) => {
   plano = p; req = { ...r, ...(p.requisitos || {}) };
   plano.original.archivo = idPlano + '/' + plano.original.archivo;
+  if (plano.original.sin_superponer) document.getElementById('verOriginal').closest('label').style.display = 'none';
   document.title = plano.titulo;
   document.getElementById('titulo').textContent = plano.titulo;
   document.getElementById('variantes').innerHTML = plano.variantes.map(v => `<button data-id="${v.id}">${v.nombre}</button>`).join('');
