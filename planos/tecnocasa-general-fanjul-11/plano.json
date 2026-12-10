@@ -1,0 +1,463 @@
+{
+  "id": "tecnocasa-general-fanjul-11",
+  "titulo": "Piso en General Fanjul 11 (Tecnocasa)",
+  "anuncio": {
+    "portal": "Tecnocasa",
+    "url": null,
+    "precio": 245000,
+    "superficie": 63.5,
+    "superficie_construida": null,
+    "habitaciones": 3,
+    "banos": 1,
+    "planta": "",
+    "barrio": "General Fanjul 11, Madrid",
+    "direccion": "C/ General Fanjul 11",
+    "coordenadas": null,
+    "estado": "",
+    "orientacion": "Exterior",
+    "agencia": "Tecnocasa",
+    "notas": "Sin enlace de anuncio: plano dibujado a mano por Marta con cotas. 63,5 m² sin saber si útiles o construidos. Calefacción, doble ventana, caldera, puertas bajas. El redibujo es una aproximación rectangular: el piso real tiene bordes inclinados."
+  },
+  "original": {
+    "archivo": "original.png",
+    "px_por_m": 250,
+    "origen_px": [
+      560,
+      430
+    ],
+    "ancho_px": 4032,
+    "alto_px": 3024,
+    "sin_superponer": true
+  },
+  "grosor_muro": 0.18,
+  "zona_humeda": [
+    [
+      [
+        0,
+        3.85
+      ],
+      [
+        2.48,
+        3.85
+      ],
+      [
+        2.48,
+        9.3
+      ],
+      [
+        0,
+        9.3
+      ]
+    ]
+  ],
+  "fijos": [],
+  "variantes": [
+    {
+      "id": "original",
+      "nombre": "Original",
+      "descripcion": "Distribución actual según el boceto a mano, redibujada de forma aproximada.",
+      "notas": [
+        "Geometría aproximada: el boceto tiene bordes inclinados que aquí se simplifican como rectos."
+      ],
+      "estancias": [
+        {
+          "nombre": "Dormitorio 2",
+          "tipo": "dormitorio",
+          "poligono": [
+            [
+              0,
+              0
+            ],
+            [
+              2.48,
+              0
+            ],
+            [
+              2.48,
+              3.85
+            ],
+            [
+              0,
+              3.85
+            ]
+          ]
+        },
+        {
+          "nombre": "Armarios",
+          "tipo": "otro",
+          "poligono": [
+            [
+              2.48,
+              0
+            ],
+            [
+              3.68,
+              0
+            ],
+            [
+              3.68,
+              2.33
+            ],
+            [
+              2.48,
+              2.33
+            ]
+          ],
+          "etiqueta": [
+            3.08,
+            1.2
+          ]
+        },
+        {
+          "nombre": "Dormitorio 1",
+          "tipo": "dormitorio",
+          "poligono": [
+            [
+              3.68,
+              0
+            ],
+            [
+              7.1,
+              0
+            ],
+            [
+              7.1,
+              2.33
+            ],
+            [
+              3.68,
+              2.33
+            ]
+          ]
+        },
+        {
+          "nombre": "Salón",
+          "tipo": "salon",
+          "poligono": [
+            [
+              3.64,
+              2.33
+            ],
+            [
+              8.1,
+              2.33
+            ],
+            [
+              8.1,
+              5.39
+            ],
+            [
+              3.64,
+              5.39
+            ]
+          ],
+          "etiqueta": [
+            5.8,
+            3.9
+          ]
+        },
+        {
+          "nombre": "Terraza",
+          "tipo": "terraza",
+          "poligono": [
+            [
+              8.1,
+              2.33
+            ],
+            [
+              9.39,
+              2.33
+            ],
+            [
+              9.39,
+              5.38
+            ],
+            [
+              8.1,
+              5.38
+            ]
+          ],
+          "etiqueta": [
+            8.7,
+            3.9
+          ]
+        },
+        {
+          "nombre": "Baño",
+          "tipo": "bano",
+          "poligono": [
+            [
+              0,
+              3.85
+            ],
+            [
+              2.48,
+              3.85
+            ],
+            [
+              2.48,
+              5.14
+            ],
+            [
+              0,
+              5.14
+            ]
+          ],
+          "etiqueta": [
+            1.24,
+            4.5
+          ]
+        },
+        {
+          "nombre": "Cocina",
+          "tipo": "cocina",
+          "poligono": [
+            [
+              0,
+              5.14
+            ],
+            [
+              2.48,
+              5.14
+            ],
+            [
+              2.48,
+              9.3
+            ],
+            [
+              0,
+              9.3
+            ]
+          ],
+          "etiqueta": [
+            1.24,
+            7.2
+          ]
+        },
+        {
+          "nombre": "Hall",
+          "tipo": "hall",
+          "poligono": [
+            [
+              2.48,
+              2.33
+            ],
+            [
+              3.64,
+              2.33
+            ],
+            [
+              3.64,
+              5.39
+            ],
+            [
+              5.5,
+              5.39
+            ],
+            [
+              5.5,
+              9.3
+            ],
+            [
+              2.48,
+              9.3
+            ]
+          ],
+          "etiqueta": [
+            4.4,
+            7.3
+          ]
+        },
+        {
+          "nombre": "Dormitorio 3",
+          "tipo": "dormitorio",
+          "poligono": [
+            [
+              5.5,
+              5.51
+            ],
+            [
+              8.1,
+              5.51
+            ],
+            [
+              8.1,
+              9.3
+            ],
+            [
+              5.5,
+              9.3
+            ]
+          ],
+          "etiqueta": [
+            6.8,
+            7.4
+          ]
+        }
+      ],
+      "huecos": [
+        {
+          "tipo": "ventana",
+          "a": [
+            0.6,
+            0
+          ],
+          "b": [
+            1.8,
+            0
+          ]
+        },
+        {
+          "tipo": "ventana",
+          "a": [
+            4.6,
+            0
+          ],
+          "b": [
+            6.2,
+            0
+          ]
+        },
+        {
+          "tipo": "balconera",
+          "a": [
+            6.5,
+            2.33
+          ],
+          "b": [
+            7.9,
+            2.33
+          ]
+        },
+        {
+          "tipo": "ventana",
+          "a": [
+            0.8,
+            9.3
+          ],
+          "b": [
+            2.0,
+            9.3
+          ]
+        },
+        {
+          "tipo": "ventana",
+          "a": [
+            6.7,
+            9.3
+          ],
+          "b": [
+            7.7,
+            9.3
+          ]
+        },
+        {
+          "tipo": "entrada",
+          "a": [
+            3.3,
+            9.3
+          ],
+          "b": [
+            4.15,
+            9.3
+          ],
+          "hacia": [
+            3.7,
+            8.9
+          ]
+        },
+        {
+          "tipo": "puerta",
+          "a": [
+            2.48,
+            3.0
+          ],
+          "b": [
+            2.48,
+            3.7
+          ],
+          "hacia": [
+            2.1,
+            3.35
+          ]
+        },
+        {
+          "tipo": "puerta",
+          "a": [
+            3.0,
+            2.33
+          ],
+          "b": [
+            3.6,
+            2.33
+          ],
+          "hacia": [
+            3.3,
+            2.7
+          ]
+        },
+        {
+          "tipo": "puerta",
+          "a": [
+            2.48,
+            4.3
+          ],
+          "b": [
+            2.48,
+            5.0
+          ],
+          "hacia": [
+            2.85,
+            4.65
+          ]
+        },
+        {
+          "tipo": "puerta",
+          "a": [
+            2.48,
+            5.6
+          ],
+          "b": [
+            2.48,
+            6.3
+          ],
+          "hacia": [
+            2.1,
+            5.95
+          ]
+        },
+        {
+          "tipo": "puerta",
+          "a": [
+            4.5,
+            5.39
+          ],
+          "b": [
+            5.2,
+            5.39
+          ],
+          "hacia": [
+            4.85,
+            5.0
+          ]
+        },
+        {
+          "tipo": "puerta",
+          "a": [
+            5.5,
+            6.4
+          ],
+          "b": [
+            5.5,
+            7.1
+          ],
+          "hacia": [
+            5.85,
+            6.75
+          ]
+        }
+      ],
+      "muebles": []
+    }
+  ]
+}

@@ -284,7 +284,7 @@ function mostrarAnuncio(a) {
     <p><strong>${precio}</strong> · ${a.superficie} m²${a.superficie_construida ? ` útiles (${a.superficie_construida} construidos)` : ''} · ${m2} €/m²</p>
     <p class="pequeno">${a.habitaciones} hab. · ${a.banos} baño · Planta ${a.planta}<br>
     ${a.direccion}, ${a.barrio}<br>${a.estado}${a.orientacion ? ' · Orientación ' + a.orientacion : ''} · ${a.agencia}<br>${a.notas}</p>
-    <p><a href="${a.url}" target="_blank" rel="noopener">Ver anuncio en ${a.portal}</a>${a.coordenadas ? ` ·
+    <p>${a.url ? `<a href="${a.url}" target="_blank" rel="noopener">Ver anuncio en ${a.portal}</a>` : 'Sin enlace de anuncio'}${a.coordenadas ? ` ·
     <a href="https://www.google.com/maps?q=${a.coordenadas.join(',')}" target="_blank" rel="noopener">Mapa</a>` : ''}</p>`;
 }
 
