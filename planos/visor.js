@@ -92,6 +92,9 @@ function dibujar(v) {
     const [cx, cy] = e.etiqueta || centroide(e.poligono);
     const n = el('text', { x: cx, y: cy, 'font-size': 0.24, 'font-weight': 600 }, gTxt); n.textContent = e.nombre;
     const a = el('text', { x: cx, y: cy + 0.3, 'font-size': 0.22 }, gTxt); a.textContent = fmt(areaUtil(e.poligono)) + ' m²';
+    const xs = e.poligono.map(p => p[0]), ys = e.poligono.map(p => p[1]);
+    const dm = el('text', { x: cx, y: cy + 0.58, 'font-size': 0.17, fill: '#666' }, gTxt);
+    dm.textContent = (Math.max(...xs) - Math.min(...xs)).toFixed(2).replace('.', ',') + ' × ' + (Math.max(...ys) - Math.min(...ys)).toFixed(2).replace('.', ',');
   }
   el('image', { href: o.archivo, x: -o.origen_px[0] / s, y: -o.origen_px[1] / s, width: o.ancho_px / s, height: o.alto_px / s, opacity: 0.5 }, gFoto);
   svg.appendChild(gFoto);
