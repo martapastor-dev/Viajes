@@ -92,7 +92,7 @@ function dibujar(v) {
     const [cx, cy] = e.etiqueta || centroide(e.poligono);
     const n = el('text', { x: cx, y: cy, 'font-size': 0.24, 'font-weight': 600 }, gTxt); n.textContent = e.nombre;
     const a = el('text', { x: cx, y: cy + 0.3, 'font-size': 0.22 }, gTxt); a.textContent = fmt(areaUtil(e.poligono)) + ' m²';
-    if (e.poligono.length === 4) {
+    if (e.poligono.length === 4 && e.tipo !== 'terraza') {
       const xs = e.poligono.map(p => p[0]), ys = e.poligono.map(p => p[1]);
       const dm = el('text', { x: cx, y: cy + 0.58, 'font-size': 0.17, fill: '#666' }, gTxt);
       const t2 = plano.grosor_muro || 0.18;
