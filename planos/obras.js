@@ -51,9 +51,15 @@ function compararMuros(original, variante, fijos) {
   const mo = murosMacizos(pol(original), original.huecos), mv = murosMacizos(pol(variante), variante.huecos);
   const aSeg = (r, [i, f]) => [[r.ux * i - r.uy * r.off, r.uy * i + r.ux * r.off], [r.ux * f - r.uy * r.off, r.uy * f + r.ux * r.off]];
   const tirar = [], construir = [];
+  // Los pilares (muebles con tipo "pilar") se conservan: su tramo de muro no cuenta como derribo.
+  const pilares = r => (variante.muebles || []).filter(m => m.tipo === 'pilar').flatMap(m => {
+    const c = [[m.x, m.y], [m.x + m.w, m.y], [m.x, m.y + m.h], [m.x + m.w, m.y + m.h]];
+    const perp = c.map(p => -r.uy * p[0] + r.ux * p[1]), a = c.map(p => proyectar(r, p));
+    return Math.min(...perp) <= r.off + 1e-6 && Math.max(...perp) >= r.off - 1e-6 ? [[Math.min(...a), Math.max(...a)]] : [];
+  });
   for (const k of new Set([...Object.keys(mo), ...Object.keys(mv)])) {
     const r = (mo[k] || mv[k]).r, o = mo[k] ? mo[k].tramos : [], v = mv[k] ? mv[k].tramos : [];
-    for (const t of restar(o, v)) tirar.push({ seg: aSeg(r, t), largo: t[1] - t[0] });
+    for (const t of restar(restar(o, v), pilares(r))) tirar.push({ seg: aSeg(r, t), largo: t[1] - t[0] });
     for (const t of restar(v, o)) construir.push({ seg: aSeg(r, t), largo: t[1] - t[0] });
   }
   const suma = l => l.reduce((s, x) => s + x.largo, 0);
