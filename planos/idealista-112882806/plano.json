@@ -1,0 +1,1530 @@
+{
+ "id": "idealista-112882806",
+ "titulo": "Piso en C/ d'Abejuela, Trinitat, València (Idealista)",
+ "anuncio": {
+  "portal": "Idealista",
+  "url": "https://www.idealista.com/inmueble/112882806/",
+  "precio": 248000,
+  "superficie": 81,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "3ª exterior con ascensor",
+  "barrio": "Trinitat, La Saïdia, València",
+  "direccion": "Calle d'Abejuela",
+  "coordenadas": null,
+  "estado": "Segunda mano / para reformar",
+  "orientacion": null,
+  "agencia": "Habitale Mestalla",
+  "notas": "81 m² construidos y 73 m² útiles según la ficha, pero las estancias del plano suman unos 56 m². Construido en 1962. Alquilado (600 €/mes, contrato hasta finales de 2027). Balcón. Consumo 370 kWh/m² año. Frente a los Jardines del Real (Viveros). Ref. 46-3501580."
+ },
+ "original": {
+  "archivo": "original.png",
+  "px_por_m": 79.0,
+  "origen_px": [
+   79.5,
+   110
+  ],
+  "ancho_px": 1062,
+  "alto_px": 860
+ },
+ "grosor_muro": 0.14,
+ "zona_humeda": [
+  [
+   [
+    3.96,
+    7.19
+   ],
+   [
+    6.52,
+    7.19
+   ],
+   [
+    6.52,
+    8.08
+   ],
+   [
+    5.68,
+    8.08
+   ],
+   [
+    5.68,
+    8.82
+   ],
+   [
+    3.96,
+    8.82
+   ]
+  ],
+  [
+   [
+    6.52,
+    4.57
+   ],
+   [
+    10.8,
+    4.57
+   ],
+   [
+    10.8,
+    6.32
+   ],
+   [
+    6.52,
+    6.32
+   ]
+  ]
+ ],
+ "fijos": [
+  {
+   "nombre": "Balcón",
+   "tipo": "terraza",
+   "poligono": [
+    [
+     9.99,
+     6.32
+    ],
+    [
+     10.8,
+     6.32
+    ],
+    [
+     10.8,
+     8.82
+    ],
+    [
+     9.99,
+     8.82
+    ]
+   ]
+  }
+ ],
+ "variantes": [
+  {
+   "id": "original",
+   "nombre": "Original",
+   "descripcion": "Distribución actual del anuncio, redibujada a escala con sus cotas (10,90 × 8,91 m exteriores). El balcón es fijo.",
+   "estancias": [
+    {
+     "nombre": "Despacho",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       6.52,
+       0
+      ],
+      [
+       10.8,
+       0
+      ],
+      [
+       10.8,
+       2.8
+      ],
+      [
+       6.52,
+       2.8
+      ]
+     ]
+    },
+    {
+     "nombre": "Dormitorio",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       6.52,
+       2.8
+      ],
+      [
+       10.8,
+       2.8
+      ],
+      [
+       10.8,
+       4.57
+      ],
+      [
+       6.52,
+       4.57
+      ]
+     ]
+    },
+    {
+     "nombre": "Cocina",
+     "tipo": "cocina",
+     "poligono": [
+      [
+       6.52,
+       4.57
+      ],
+      [
+       10.8,
+       4.57
+      ],
+      [
+       10.8,
+       6.32
+      ],
+      [
+       6.52,
+       6.32
+      ]
+     ]
+    },
+    {
+     "nombre": "Dormitorio",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       6.52,
+       6.32
+      ],
+      [
+       9.99,
+       6.32
+      ],
+      [
+       9.99,
+       8.82
+      ],
+      [
+       6.52,
+       8.82
+      ]
+     ]
+    },
+    {
+     "nombre": "Dormitorio",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       0,
+       5.59
+      ],
+      [
+       3.96,
+       5.59
+      ],
+      [
+       3.96,
+       8.82
+      ],
+      [
+       0,
+       8.82
+      ]
+     ]
+    },
+    {
+     "nombre": "Baño",
+     "tipo": "bano",
+     "poligono": [
+      [
+       3.96,
+       7.19
+      ],
+      [
+       6.52,
+       7.19
+      ],
+      [
+       6.52,
+       8.08
+      ],
+      [
+       5.68,
+       8.08
+      ],
+      [
+       5.68,
+       8.82
+      ],
+      [
+       3.96,
+       8.82
+      ]
+     ],
+     "etiqueta": [
+      4.8,
+      8.2
+     ]
+    },
+    {
+     "nombre": "Recibidor + pasillo",
+     "tipo": "hall",
+     "poligono": [
+      [
+       5.03,
+       1.85
+      ],
+      [
+       6.52,
+       1.85
+      ],
+      [
+       6.52,
+       7.19
+      ],
+      [
+       3.96,
+       7.19
+      ],
+      [
+       3.96,
+       6.32
+      ],
+      [
+       5.58,
+       6.32
+      ],
+      [
+       5.58,
+       3.79
+      ],
+      [
+       5.03,
+       3.79
+      ]
+     ],
+     "etiqueta": [
+      5.8,
+      3.0
+     ]
+    }
+   ],
+   "huecos": [
+    {
+     "tipo": "ventana",
+     "a": [
+      0,
+      6.08
+     ],
+     "b": [
+      0,
+      7.72
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      0.5
+     ],
+     "b": [
+      10.8,
+      1.71
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      2.97
+     ],
+     "b": [
+      10.8,
+      4.24
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      4.81
+     ],
+     "b": [
+      10.8,
+      6.2
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      9.99,
+      6.96
+     ],
+     "b": [
+      9.99,
+      7.91
+     ]
+    },
+    {
+     "tipo": "entrada",
+     "a": [
+      5.45,
+      1.85
+     ],
+     "b": [
+      6.08,
+      1.85
+     ],
+     "hacia": [
+      5.7,
+      2.3
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      2.68
+     ],
+     "b": [
+      6.52,
+      2.0
+     ],
+     "hacia": [
+      7.0,
+      2.3
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      4.33
+     ],
+     "b": [
+      6.52,
+      3.65
+     ],
+     "hacia": [
+      7.0,
+      4.0
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      4.66
+     ],
+     "b": [
+      6.52,
+      5.34
+     ],
+     "hacia": [
+      7.0,
+      5.0
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      6.43
+     ],
+     "b": [
+      6.52,
+      7.06
+     ],
+     "hacia": [
+      7.0,
+      6.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      3.96,
+      6.43
+     ],
+     "b": [
+      3.96,
+      7.06
+     ],
+     "hacia": [
+      3.5,
+      6.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      4.85,
+      7.19
+     ],
+     "b": [
+      5.47,
+      7.19
+     ],
+     "hacia": [
+      5.1,
+      7.6
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      10.74,
+      6.32
+     ],
+     "b": [
+      10.13,
+      6.32
+     ],
+     "hacia": [
+      10.4,
+      6.8
+     ]
+    }
+   ],
+   "muebles": [
+    {
+     "nombre": "Pilar",
+     "x": 10.45,
+     "y": 0.06,
+     "w": 0.29,
+     "h": 0.32,
+     "tipo": "pilar"
+    },
+    {
+     "nombre": "Pilar",
+     "x": 10.45,
+     "y": 4.41,
+     "w": 0.29,
+     "h": 0.27,
+     "tipo": "pilar"
+    },
+    {
+     "nombre": "Encimera",
+     "x": 6.59,
+     "y": 5.65,
+     "w": 3.4,
+     "h": 0.6,
+     "tipo": "encimera"
+    },
+    {
+     "nombre": "Fregadero",
+     "x": 8.3,
+     "y": 5.75,
+     "w": 0.75,
+     "h": 0.45,
+     "forma": "fregadero"
+    }
+   ]
+  },
+  {
+   "id": "A",
+   "nombre": "A · 2 dormitorios + 1 baño",
+   "descripcion": "Dormitorios abajo y zona común arriba. El dormitorio de abajo a la derecha sube 42 cm sobre la cocina para llegar a 9 m². La cocina queda en la franja de la cocina actual y el balcón se sigue usando desde la cocina-salón-comedor.",
+   "notas": [
+    "Los dormitorios quedan abajo (el de la izquierda y el de abajo a la derecha) y el despacho, el dormitorio pequeño y la cocina se unen arriba en la cocina-salón-comedor.",
+    "Se tiran los dos tabiques entre despacho, dormitorio pequeño y cocina, y parte del muro del pasillo. Hay que comprobar si alguno es de carga; los pilares de fachada se quedan.",
+    "El baño crece 50 cm hacia el dormitorio 1, fuera de su hueco actual: hay que llevar el desagüe a la bajante del baño."
+   ],
+   "estancias": [
+    {
+     "nombre": "Dormitorio 1",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       0,
+       5.59
+      ],
+      [
+       3.96,
+       5.59
+      ],
+      [
+       3.96,
+       7.19
+      ],
+      [
+       3.46,
+       7.19
+      ],
+      [
+       3.46,
+       8.82
+      ],
+      [
+       0,
+       8.82
+      ]
+     ]
+    },
+    {
+     "nombre": "Dormitorio 2",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       6.52,
+       5.9
+      ],
+      [
+       9.99,
+       5.9
+      ],
+      [
+       9.99,
+       8.82
+      ],
+      [
+       6.52,
+       8.82
+      ]
+     ]
+    },
+    {
+     "nombre": "Baño",
+     "tipo": "bano",
+     "poligono": [
+      [
+       3.46,
+       7.19
+      ],
+      [
+       6.52,
+       7.19
+      ],
+      [
+       6.52,
+       8.08
+      ],
+      [
+       5.68,
+       8.08
+      ],
+      [
+       5.68,
+       8.82
+      ],
+      [
+       3.46,
+       8.82
+      ]
+     ],
+     "etiqueta": [
+      4.5,
+      7.6
+     ]
+    },
+    {
+     "nombre": "Recibidor + pasillo",
+     "tipo": "hall",
+     "poligono": [
+      [
+       5.03,
+       1.85
+      ],
+      [
+       6.52,
+       1.85
+      ],
+      [
+       6.52,
+       7.19
+      ],
+      [
+       3.96,
+       7.19
+      ],
+      [
+       3.96,
+       6.32
+      ],
+      [
+       5.58,
+       6.32
+      ],
+      [
+       5.58,
+       3.79
+      ],
+      [
+       5.03,
+       3.79
+      ]
+     ],
+     "etiqueta": [
+      5.8,
+      3.0
+     ]
+    },
+    {
+     "nombre": "Cocina-salón-comedor",
+     "tipo": "csc",
+     "poligono": [
+      [
+       6.52,
+       0
+      ],
+      [
+       10.8,
+       0
+      ],
+      [
+       10.8,
+       6.32
+      ],
+      [
+       9.99,
+       6.32
+      ],
+      [
+       9.99,
+       5.9
+      ],
+      [
+       6.52,
+       5.9
+      ]
+     ],
+     "etiqueta": [
+      8.6,
+      2.3
+     ],
+     "zona_cocina": [
+      [
+       6.52,
+       4.57
+      ],
+      [
+       10.8,
+       4.57
+      ],
+      [
+       10.8,
+       5.9
+      ],
+      [
+       6.52,
+       5.9
+      ]
+     ]
+    }
+   ],
+   "huecos": [
+    {
+     "tipo": "ventana",
+     "a": [
+      0,
+      6.08
+     ],
+     "b": [
+      0,
+      7.72
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      0.5
+     ],
+     "b": [
+      10.8,
+      1.71
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      2.97
+     ],
+     "b": [
+      10.8,
+      4.24
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      4.81
+     ],
+     "b": [
+      10.8,
+      6.2
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      9.99,
+      6.96
+     ],
+     "b": [
+      9.99,
+      7.91
+     ]
+    },
+    {
+     "tipo": "entrada",
+     "a": [
+      5.45,
+      1.85
+     ],
+     "b": [
+      6.08,
+      1.85
+     ],
+     "hacia": [
+      5.7,
+      2.3
+     ]
+    },
+    {
+     "tipo": "paso",
+     "a": [
+      6.52,
+      1.95
+     ],
+     "b": [
+      6.52,
+      3.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      3.96,
+      6.43
+     ],
+     "b": [
+      3.96,
+      7.06
+     ],
+     "hacia": [
+      3.5,
+      6.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      4.85,
+      7.19
+     ],
+     "b": [
+      5.47,
+      7.19
+     ],
+     "hacia": [
+      5.1,
+      7.6
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      6.43
+     ],
+     "b": [
+      6.52,
+      7.06
+     ],
+     "hacia": [
+      7.0,
+      6.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      10.74,
+      6.32
+     ],
+     "b": [
+      10.13,
+      6.32
+     ],
+     "hacia": [
+      10.4,
+      6.8
+     ]
+    }
+   ],
+   "muebles": [
+    {
+     "nombre": "Pilar",
+     "x": 10.45,
+     "y": 0.06,
+     "w": 0.29,
+     "h": 0.32,
+     "tipo": "pilar"
+    },
+    {
+     "nombre": "Pilar",
+     "x": 10.45,
+     "y": 4.41,
+     "w": 0.29,
+     "h": 0.27,
+     "tipo": "pilar"
+    },
+    {
+     "nombre": "Cama 150",
+     "x": 0.9,
+     "y": 6.75,
+     "w": 1.5,
+     "h": 2.0
+    },
+    {
+     "nombre": "Escritorio",
+     "x": 0.3,
+     "y": 5.66,
+     "w": 1.2,
+     "h": 0.6,
+     "tipo": "escritorio"
+    },
+    {
+     "nombre": "Armario",
+     "x": 2.2,
+     "y": 5.66,
+     "w": 1.2,
+     "h": 0.6
+    },
+    {
+     "nombre": "Ducha",
+     "x": 3.53,
+     "y": 7.95,
+     "w": 1.2,
+     "h": 0.8
+    },
+    {
+     "nombre": "WC",
+     "x": 5.1,
+     "y": 8.1,
+     "w": 0.45,
+     "h": 0.65
+    },
+    {
+     "nombre": "Lavabo",
+     "x": 5.8,
+     "y": 7.26,
+     "w": 0.6,
+     "h": 0.45
+    },
+    {
+     "nombre": "Cama 150",
+     "x": 7.7,
+     "y": 6.75,
+     "w": 1.5,
+     "h": 2.0
+    },
+    {
+     "nombre": "Escritorio",
+     "x": 8.85,
+     "y": 5.97,
+     "w": 1.0,
+     "h": 0.5,
+     "tipo": "escritorio"
+    },
+    {
+     "nombre": "Armario",
+     "x": 6.59,
+     "y": 8.15,
+     "w": 1.0,
+     "h": 0.6
+    },
+    {
+     "nombre": "Mesa",
+     "x": 7.6,
+     "y": 0.9,
+     "w": 1.4,
+     "h": 0.8
+    },
+    {
+     "nombre": "Sofá",
+     "x": 7.6,
+     "y": 3.0,
+     "w": 2.2,
+     "h": 0.9
+    },
+    {
+     "nombre": "Nevera",
+     "x": 6.59,
+     "y": 5.18,
+     "w": 0.6,
+     "h": 0.65,
+     "tipo": "nevera"
+    },
+    {
+     "nombre": "Encimera",
+     "x": 7.25,
+     "y": 5.23,
+     "w": 2.55,
+     "h": 0.6,
+     "tipo": "encimera"
+    },
+    {
+     "nombre": "Fregadero",
+     "x": 8.2,
+     "y": 5.3,
+     "w": 0.75,
+     "h": 0.45,
+     "forma": "fregadero"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "nombre": "B · 2 dormitorios + 2 baños",
+   "descripcion": "Como la A, pero el baño 2 ocupa la mitad izquierda de la cocina actual (zona de bajantes) y se entra desde el pasillo. El recibidor se abre a la cocina-salón-comedor, el dormitorio 2 sube 77 cm y el balcón pasa a usarse desde el dormitorio 2.",
+   "notas": [
+    "El baño 2 queda dentro de la cocina actual, junto a su bajante.",
+    "El tabique nuevo entre la cocina y el dormitorio 2 cae en mitad de la ventana de la cocina: hay que partirla en dos (obra de fachada).",
+    "Se entra al piso directamente a la cocina-salón-comedor; el pasillo sigue llevando a los dormitorios y baños.",
+    "Los dormitorios quedan abajo (el de la izquierda y el de abajo a la derecha) y el despacho, el dormitorio pequeño y la cocina se unen arriba en la cocina-salón-comedor.",
+    "Se tiran los dos tabiques entre despacho, dormitorio pequeño y cocina, y parte del muro del pasillo. Hay que comprobar si alguno es de carga; los pilares de fachada se quedan.",
+    "El baño crece 50 cm hacia el dormitorio 1, fuera de su hueco actual: hay que llevar el desagüe a la bajante del baño."
+   ],
+   "estancias": [
+    {
+     "nombre": "Dormitorio 1",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       0,
+       5.59
+      ],
+      [
+       3.96,
+       5.59
+      ],
+      [
+       3.96,
+       7.19
+      ],
+      [
+       3.46,
+       7.19
+      ],
+      [
+       3.46,
+       8.82
+      ],
+      [
+       0,
+       8.82
+      ]
+     ]
+    },
+    {
+     "nombre": "Dormitorio 2",
+     "tipo": "dormitorio",
+     "poligono": [
+      [
+       6.52,
+       6.32
+      ],
+      [
+       8.25,
+       6.32
+      ],
+      [
+       8.25,
+       5.55
+      ],
+      [
+       10.8,
+       5.55
+      ],
+      [
+       10.8,
+       6.32
+      ],
+      [
+       9.99,
+       6.32
+      ],
+      [
+       9.99,
+       8.82
+      ],
+      [
+       6.52,
+       8.82
+      ]
+     ]
+    },
+    {
+     "nombre": "Baño",
+     "tipo": "bano",
+     "poligono": [
+      [
+       3.46,
+       7.19
+      ],
+      [
+       6.52,
+       7.19
+      ],
+      [
+       6.52,
+       8.08
+      ],
+      [
+       5.68,
+       8.08
+      ],
+      [
+       5.68,
+       8.82
+      ],
+      [
+       3.46,
+       8.82
+      ]
+     ],
+     "etiqueta": [
+      4.5,
+      7.6
+     ]
+    },
+    {
+     "nombre": "Baño 2",
+     "tipo": "bano",
+     "poligono": [
+      [
+       6.52,
+       4.57
+      ],
+      [
+       8.25,
+       4.57
+      ],
+      [
+       8.25,
+       6.32
+      ],
+      [
+       6.52,
+       6.32
+      ]
+     ],
+     "etiqueta": [
+      7.0,
+      5.6
+     ]
+    },
+    {
+     "nombre": "Pasillo",
+     "tipo": "hall",
+     "poligono": [
+      [
+       5.58,
+       3.79
+      ],
+      [
+       6.52,
+       3.79
+      ],
+      [
+       6.52,
+       7.19
+      ],
+      [
+       3.96,
+       7.19
+      ],
+      [
+       3.96,
+       6.32
+      ],
+      [
+       5.58,
+       6.32
+      ]
+     ],
+     "etiqueta": [
+      6.05,
+      4.3
+     ]
+    },
+    {
+     "nombre": "Cocina-salón-comedor",
+     "tipo": "csc",
+     "poligono": [
+      [
+       6.52,
+       0
+      ],
+      [
+       10.8,
+       0
+      ],
+      [
+       10.8,
+       5.55
+      ],
+      [
+       8.25,
+       5.55
+      ],
+      [
+       8.25,
+       4.57
+      ],
+      [
+       6.52,
+       4.57
+      ],
+      [
+       6.52,
+       3.79
+      ],
+      [
+       5.03,
+       3.79
+      ],
+      [
+       5.03,
+       1.85
+      ],
+      [
+       6.52,
+       1.85
+      ]
+     ],
+     "etiqueta": [
+      8.6,
+      2.3
+     ],
+     "zona_cocina": [
+      [
+       8.25,
+       4.57
+      ],
+      [
+       10.8,
+       4.57
+      ],
+      [
+       10.8,
+       5.55
+      ],
+      [
+       8.25,
+       5.55
+      ]
+     ]
+    }
+   ],
+   "huecos": [
+    {
+     "tipo": "ventana",
+     "a": [
+      0,
+      6.08
+     ],
+     "b": [
+      0,
+      7.72
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      0.5
+     ],
+     "b": [
+      10.8,
+      1.71
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      2.97
+     ],
+     "b": [
+      10.8,
+      4.24
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      9.99,
+      6.96
+     ],
+     "b": [
+      9.99,
+      7.91
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      4.81
+     ],
+     "b": [
+      10.8,
+      5.45
+     ]
+    },
+    {
+     "tipo": "ventana",
+     "a": [
+      10.8,
+      5.65
+     ],
+     "b": [
+      10.8,
+      6.2
+     ]
+    },
+    {
+     "tipo": "entrada",
+     "a": [
+      5.45,
+      1.85
+     ],
+     "b": [
+      6.08,
+      1.85
+     ],
+     "hacia": [
+      5.7,
+      2.3
+     ]
+    },
+    {
+     "tipo": "paso",
+     "a": [
+      6.52,
+      1.95
+     ],
+     "b": [
+      6.52,
+      3.7
+     ]
+    },
+    {
+     "tipo": "paso",
+     "a": [
+      5.65,
+      3.79
+     ],
+     "b": [
+      6.45,
+      3.79
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      3.96,
+      6.43
+     ],
+     "b": [
+      3.96,
+      7.06
+     ],
+     "hacia": [
+      3.5,
+      6.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      4.85,
+      7.19
+     ],
+     "b": [
+      5.47,
+      7.19
+     ],
+     "hacia": [
+      5.1,
+      7.6
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      6.43
+     ],
+     "b": [
+      6.52,
+      7.06
+     ],
+     "hacia": [
+      7.0,
+      6.7
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      10.74,
+      6.32
+     ],
+     "b": [
+      10.13,
+      6.32
+     ],
+     "hacia": [
+      10.4,
+      6.8
+     ]
+    },
+    {
+     "tipo": "puerta",
+     "a": [
+      6.52,
+      4.7
+     ],
+     "b": [
+      6.52,
+      5.3
+     ],
+     "hacia": [
+      7.0,
+      5.0
+     ]
+    }
+   ],
+   "muebles": [
+    {
+     "nombre": "Pilar",
+     "x": 10.45,
+     "y": 0.06,
+     "w": 0.29,
+     "h": 0.32,
+     "tipo": "pilar"
+    },
+    {
+     "nombre": "Pilar",
+     "x": 10.45,
+     "y": 4.41,
+     "w": 0.29,
+     "h": 0.27,
+     "tipo": "pilar"
+    },
+    {
+     "nombre": "Cama 150",
+     "x": 0.9,
+     "y": 6.75,
+     "w": 1.5,
+     "h": 2.0
+    },
+    {
+     "nombre": "Escritorio",
+     "x": 0.3,
+     "y": 5.66,
+     "w": 1.2,
+     "h": 0.6,
+     "tipo": "escritorio"
+    },
+    {
+     "nombre": "Armario",
+     "x": 2.2,
+     "y": 5.66,
+     "w": 1.2,
+     "h": 0.6
+    },
+    {
+     "nombre": "Ducha",
+     "x": 3.53,
+     "y": 7.95,
+     "w": 1.2,
+     "h": 0.8
+    },
+    {
+     "nombre": "WC",
+     "x": 5.1,
+     "y": 8.1,
+     "w": 0.45,
+     "h": 0.65
+    },
+    {
+     "nombre": "Lavabo",
+     "x": 5.8,
+     "y": 7.26,
+     "w": 0.6,
+     "h": 0.45
+    },
+    {
+     "nombre": "Cama 150",
+     "x": 7.7,
+     "y": 6.75,
+     "w": 1.5,
+     "h": 2.0
+    },
+    {
+     "nombre": "Escritorio",
+     "x": 8.85,
+     "y": 5.97,
+     "w": 1.0,
+     "h": 0.5,
+     "tipo": "escritorio"
+    },
+    {
+     "nombre": "Armario",
+     "x": 6.59,
+     "y": 8.15,
+     "w": 1.0,
+     "h": 0.6
+    },
+    {
+     "nombre": "Mesa",
+     "x": 7.6,
+     "y": 0.9,
+     "w": 1.4,
+     "h": 0.8
+    },
+    {
+     "nombre": "Sofá",
+     "x": 7.6,
+     "y": 3.0,
+     "w": 2.2,
+     "h": 0.9
+    },
+    {
+     "nombre": "Nevera",
+     "x": 8.32,
+     "y": 4.83,
+     "w": 0.6,
+     "h": 0.65,
+     "tipo": "nevera"
+    },
+    {
+     "nombre": "Encimera",
+     "x": 8.95,
+     "y": 4.88,
+     "w": 1.75,
+     "h": 0.6,
+     "tipo": "encimera"
+    },
+    {
+     "nombre": "Fregadero",
+     "x": 9.4,
+     "y": 4.95,
+     "w": 0.75,
+     "h": 0.45,
+     "forma": "fregadero"
+    },
+    {
+     "nombre": "Ducha",
+     "x": 7.38,
+     "y": 5.45,
+     "w": 0.8,
+     "h": 0.8
+    },
+    {
+     "nombre": "WC",
+     "x": 7.65,
+     "y": 4.64,
+     "w": 0.45,
+     "h": 0.65
+    },
+    {
+     "nombre": "Lavabo",
+     "x": 6.59,
+     "y": 5.8,
+     "w": 0.6,
+     "h": 0.45
+    }
+   ]
+  }
+ ]
+}
